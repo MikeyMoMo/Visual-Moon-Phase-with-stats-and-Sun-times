@@ -1,6 +1,11 @@
 # Visual-Moon-Phase-with-stats-and-Sun-times
 This is mostly a visualization of the moon phase and a tutorial on sprite invisible-color usage and rotation of sprite usage.  Updated to version 2.0+ to include Parallactic Angle for face rotation based on time, latitude & longitude.  Updated for minor timing corrections and for display and Serial monitor cleanup.  The maximum inaccuracy I have seen between this and https://www.timeanddate.com/moon/phases/ is 15 minutes.  Usually about half that.  Good enough!!  SHIP IT!!!
 
+Version 2.40 has minor UI changes but the big update is added Sun and Moon Eclipse date predictions.  This is only available from the Serial Monitor.  Enter E from the Serial Monitor or a program like PuTTY and you will receive sun and moon eclipse predictions by date and time.  Noted will be if it is visible for you are your Latitude and Longitude.
+Enter ? on the Serial Monitor for a list of all available functions.
+
+Now, back to our regularly scheduled ReadMe information...
+
 Moon Display
 
 The moon display shows:
